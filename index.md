@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I'm a Biomedical Engineering student at Cornell focusing on molecular, cellular, and systems engineering, with a business minor through the Dyson School. I do undergraduate research in the Jiang Lab and I'm especially interested in where AI meets biotech. I'm looking for research opportunities and summer internships in AI-driven biotech, ideally with a team that's building tools that reach the clinic.
