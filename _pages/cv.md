@@ -72,8 +72,13 @@ Biomedical Engineering student at Cornell focused on molecular, cellular, and sy
 
 - **Cayuga Healthcare Consulting, Analyst**  
   September 2025 to Present  
-  - Built go-to-market strategies for medtech startups SteadiWear and SensVita, including competitive analysis and pricing models  
-  - Delivered weekly client presentations with a team of 8+ analysts 
+  - Built go-to-market strategies for medtech startups SteadiWear and SensVita, including competitive analysis and pricing models
+  - Delivered weekly client presentations with a team of 8+ analysts
+ 
+- **Cornell Outdoor Education, Outdoor Odyssey Guide**  
+  October 2025 to Present  
+  - Led 6–8 incoming freshmen on a 6-day, 30-mile backpacking trip in the Finger Lakes, responsible for group safety  
+  - Applied wilderness first aid and conflict-resolution training to manage group dynamics and respond to field emergencies
 ---
 
 ## Achievements & Certifications
@@ -86,7 +91,6 @@ Biomedical Engineering student at Cornell focused on molecular, cellular, and sy
 ---
 
 ## Extracurricular Activities
-- Outdoor Odyssey Guide, Cornell Outdoor Education: led a 6-day, 30-mile Finger Lakes backpacking trip for incoming freshmen
 - Vice President, Gold Key Touring Society
 - Social Chair, Sigma Alpha Epsilon (New York Alpha)
 - Member, Beta Rho Chi (biotech and pharma pre-professional society)
