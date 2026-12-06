@@ -1,8 +1,7 @@
 --- 
 layout: project
 title:  SensTech Levodopa Biosensor
-description: Just a spaceship that I designed
-Continuous L-DOPA monitoring for Parkinson's disease, built with Cornell SensTech for SensUs 2026
+description: Continuous L-DOPA monitoring for Parkinson's disease, built with Cornell SensTech for SensUs 2026
 technologies:
   - Electrochemical biosensing
   - Cyclic voltammetry and chronoamperometry
