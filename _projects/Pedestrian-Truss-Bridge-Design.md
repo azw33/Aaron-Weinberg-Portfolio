@@ -23,20 +23,26 @@ Supports:	Pin and roller
 
 The load is shared symmetrically between two longitudinal trusses, and the final check includes the self-weight of the members.
 
-Initial Sketches and Truss Geometry
+##Initial Sketches and Truss Geometry
+I started with the two traditional chord-form trusses to narrow down from. The Howe approach puts the long members in compression, which can result in buckling. Warren, on the other hand, drops the verticals and alternates tension and compression diagonals, so it needs fewer members per panel. I decided to go with the Warren approach for this reason.
 
-Dimensioned Engineering Drawing
+/assets/images/initial.jpg
+*Figure 1: Initial design sketches.*
 
-Free-Body Diagrams
+##Dimensioned Engineering Drawing
+/assets/images/dimensioned.jpg
+*Figure 2: Bottom-chord joints 1-7 sit at 2.00 m spacing. Top-chord joints 8-13 sit at the panel midpoints (x = 1, 3, …, 11 m), 2.00 m above. Every diagonal member is 2.236 m and makes a 63.43-degree angle.*
 
-Member Force Analysis
+##Free-Body Diagrams
 
-Material and Cross-Section Selection
+##Member Force Analysis
 
-Vertical Deflection
+##Material and Cross-Section Selection
 
-Total Structural Mass
+##Vertical Deflection
 
-Design Iterations
+##Total Structural Mass
 
-Final Design and Recommendations
+##Design Iterations
+
+##Final Design and Recommendations
