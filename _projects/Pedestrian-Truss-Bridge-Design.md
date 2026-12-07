@@ -46,10 +46,14 @@ image: /assets/images/forces.jpg
 ΣFx = 0: Ax = 0 (no sideways load)
 ΣM1 = 0, and the bridge is symmetric: Ay = Ly = half the total load = 7.627 kN each
 
-/assets/images/fbd.png
+image: /assets/images/fbd.png
 *Figure 5. Free-body diagrams of single joints for the method of joints. Unknown member forces are drawn as tension, so a negative answer means the member is actually in compression. Section a–a cuts the truss in two as a second check.*
 
 ## Member Force Analysis
+I solved every joint by hand, starting at the pin 1 and working to the right. Each joint has only two unknown forces, so ΣFx = 0 and ΣFy = 0 are enough. Symmetry was used to solve the rest:
+
+image: /assets/images/members.jpg
+*Figure 6. Force in each member, in kN (people + truss weight)*
 
 ## Material and Cross-Section Selection
 I chose 6061-T6 aluminum for a few reasons. Tension members need to be strong for their weight (yield strength ÷ density). Compression members fail by buckling, which depends on stiffness (E), so they need to be stiff for their weight. Aluminum beats steel on both. 
@@ -63,6 +67,10 @@ Steel A500-C: E = 200 GPa, Fy = 317 MPa, p = 7850 kg/m^3, Fy/p = 40.4, p/(E^1/2)
 To keep the design simple, I used only two tube sizes. All tension members use the smallest tube, Ø1.000″ × 0.065″, which is already strong enough. All compression members use Ø2.500″ × 0.065″, because they have to resist buckling
 
 ## Vertical Deflection
+Deflection = Σ n·N·L / (A·E)
+Here N is the real member force, and L, A and E are the member's length, cross-sectional area, and stiffness (Young's modulus). The load is spread evenly, so the bridge sags most in the middle.
+
+Total deflection = 18.88mm <= 25mm so works within given constraints. 
 
 ## Total Structural Mass
 m = Σ ρ*Ai*Li, with ρ = 2700 kg/m^3
@@ -72,7 +80,8 @@ m = 2*(3.99 + 8.66 + 3.87 + 4.46 + 7.75) = 57.5kg
 
 ## Final Design and Recommendations
 **Final Design**
-
+image: /assets/images/final.jpg
+Mass/Truss = 28.7kg, min FS = 2.28, deflection at midspan = 18.9mm
 
 **Engineering Recommendations**
 - Joints: Connect members with bolted plates at all 13 joints, with the member centre lines meeting at one point so the joints act like the pins I assumed.
