@@ -2,11 +2,9 @@
 layout: project
 title: Pedestrian Truss Bridge Design
 description: Lightweight 12 m truss bridge for an Ithaca gorge, designed for minimum weight at a factor of safety of 2
-technologies:
-  - Autodesk Fusion
 featured: true
 image: /assets/images/dimensioned.jpg
-imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
+
 ---
 Design Objectives
 
@@ -26,14 +24,26 @@ The load is shared symmetrically between two longitudinal trusses, and the final
 ##Initial Sketches and Truss Geometry
 I started with the two traditional chord-form trusses to narrow down from. The Howe approach puts the long members in compression, which can result in buckling. Warren, on the other hand, drops the verticals and alternates tension and compression diagonals, so it needs fewer members per panel. I decided to go with the Warren approach for this reason.
 
-/assets/images/initial.jpg
+image: /assets/images/initial.jpg
 *Figure 1: Initial design sketches.*
 
+image: /assets/images/cross.jpg
+*Figure 2: The Warren with n panels has n + 1 bottom joints and n top joints (j = 2n+1), n bottom-chord members, n−1 top-chord members and 2n diagonals (m = 4n−1). With a pin (2 reactions) and a roller (1 reaction), m+r = 4n+2 = 2j. For n=6 that gives 23+3 = 26 = 2×13, so the truss is statically determinate.*
+
 ##Dimensioned Engineering Drawing
-/assets/images/dimensioned.jpg
-*Figure 2: Bottom-chord joints 1-7 sit at 2.00 m spacing. Top-chord joints 8-13 sit at the panel midpoints (x = 1, 3, …, 11 m), 2.00 m above. Every diagonal member is 2.236 m and makes a 63.43-degree angle.*
+image: /assets/images/dimensioned.jpg
+*Figure 3: Bottom-chord joints 1-7 sit at 2.00 m spacing. Top-chord joints 8-13 sit at the panel midpoints (x = 1, 3, …, 11 m), 2.00 m above. Every diagonal member is 2.236 m and makes a 63.43-degree angle.*
 
 ##Free-Body Diagrams
+Each truss carries 1.25 kN per metre. I split that load between the bottom joints based on how much deck each joint holds up: 2.000 m for the middle joints and 1.000 m for the two end joints. Each member's own weight (density × area × length × g) is split in half between its two end joints.
+Middle bottom joint: P = 1.25 kN/m × 2.00 m = 2.50 kN from people + truss weigh → PL1 = 2.50 kN + 17.7 N = 2.52 kN
+End joint: PL0 = 1.25 × 1.00 = 1.25 kN + 11.8 N = 1.26 kN 
+Total weight of the truss members (one truss) = 255 N
+
+image: /assets/images/forces.png
+*Figure 4. Free-body diagram of one whole truss, with the load at every joint (people + truss weight) and the support reactions.*
+
+
 
 ##Member Force Analysis
 
