@@ -40,7 +40,7 @@ Middle bottom joint: P = 1.25 kN/m × 2.00 m = 2.50 kN from people + truss weigh
 End joint: PL0 = 1.25 × 1.00 = 1.25 kN + 11.8 N = 1.26 kN 
 Total weight of the truss members (one truss) = 255 N
 
-image: /assets/images/forces.png
+image: /assets/images/forces.jpg
 *Figure 4. Free-body diagram of one whole truss, with the load at every joint (people + truss weight) and the support reactions.*
 
 ΣFx = 0: Ax = 0 (no sideways load)
@@ -52,11 +52,29 @@ image: /assets/images/forces.png
 ## Member Force Analysis
 
 ## Material and Cross-Section Selection
+I chose 6061-T6 aluminum for a few reasons. Tension members need to be strong for their weight (yield strength ÷ density). Compression members fail by buckling, which depends on stiffness (E), so they need to be stiff for their weight. Aluminum beats steel on both. 
+
+**Material Comparison**
+Al 6061-T6: E = 68.9 GPa, Fy = 241 MPa, p = 2700 kg/m^3, Fy/p = 89.3, p/(E^1/2) = 10.29 * 10^3, Truss mass = 28.7 kg, Deflection = 18.9 mm
+Steel A500-C: E = 200 GPa, Fy = 317 MPa, p = 7850 kg/m^3, Fy/p = 40.4, p/(E^1/2) = 17.55 * 10^3, Truss mass = 65.4 kg, Deflection = 7.5 mm
+
+**Use of round tubes:** A round tube is equally hard to buckle in every direction. It also puts the material far from the centre, which makes it stiff for its weight.
+
+To keep the design simple, I used only two tube sizes. All tension members use the smallest tube, Ø1.000″ × 0.065″, which is already strong enough. All compression members use Ø2.500″ × 0.065″, because they have to resist buckling
 
 ## Vertical Deflection
 
 ## Total Structural Mass
+m = Σ ρ*Ai*Li, with ρ = 2700 kg/m^3
+m = 2*(3.99 + 8.66 + 3.87 + 4.46 + 7.75) = 57.5kg
 
 ## Design Iterations
 
 ## Final Design and Recommendations
+**Final Design**
+
+
+**Engineering Recommendations**
+- Joints: Connect members with bolted plates at all 13 joints, with the member centre lines meeting at one point so the joints act like the pins I assumed.
+- Deck weight: I used the assignment's 30 kN as the total load. A real deck, cross beams and wind bracing add weight and need to be designed separately.
+- Corrosion: 6061-T6 holds up well outdoors. Keep it from touching steel parts directly (use stainless bolts and insulating washers), because the two metals together corrode.
