@@ -36,15 +36,15 @@ image: /assets/images/dimensioned.jpg
 
 ## Free-Body Diagrams
 Each truss carries 1.25 kN per metre. I split that load between the bottom joints based on how much deck each joint holds up: 2.000 m for the middle joints and 1.000 m for the two end joints. Each member's own weight (density × area × length × g) is split in half between its two end joints.
-Middle bottom joint: P = 1.25 kN/m × 2.00 m = 2.50 kN from people + truss weigh → PL1 = 2.50 kN + 17.7 N = 2.52 kN
-End joint: PL0 = 1.25 × 1.00 = 1.25 kN + 11.8 N = 1.26 kN 
-Total weight of the truss members (one truss) = 255 N
+Middle bottom joint: P = 1.25 kN/m × 2.00 m = 2.50 kN from people + truss weigh → PL1 = 2.50 kN + 19.7 N = 2.52 kN
+End joint: PL0 = 1.25 × 1.00 = 1.25 kN + 12.8 N = 1.26 kN 
+Total weight of the truss members (one truss) = 282 N
 
 image: /assets/images/forces.jpg
 *Figure 4. Free-body diagram of one whole truss, with the load at every joint (people + truss weight) and the support reactions.*
 
 ΣFx = 0: Ax = 0 (no sideways load)
-ΣM1 = 0, and the bridge is symmetric: Ay = Ly = half the total load = 7.627 kN each
+ΣM1 = 0, and the bridge is symmetric: Ay = Ly = half the total load = 7.641 kN each
 
 image: /assets/images/fbd.png
 *Figure 5. Free-body diagrams of single joints for the method of joints. Unknown member forces are drawn as tension, so a negative answer means the member is actually in compression. Section a–a cuts the truss in two as a second check.*
@@ -72,17 +72,20 @@ Material: 6061-T6 aluminum, E = 68.9 GPa, Fy = 241 MPa
 
 
 ## Material and Cross-Section Selection
-I chose 6061-T6 aluminum for a few reasons. Tension members need to be strong for their weight (yield strength ÷ density). Compression members fail by buckling, which depends on stiffness (E), so they need to be stiff for their weight. Aluminum beats steel on both. 
+I chose 6061-T6 aluminum for a few reasons. Tension members need to be strong for their weight (yield strength ÷ density). Compression members fail by buckling, which depends on stiffness (E), so they need to be stiff for their weight. Aluminum beats steel on both.
+
+σ = F/A = 10.83 kN / 123.2 mm^2 = 87.9 MPa for the tension member and σ = 11.46 kN / 320.8 mm^2 = 35.7 MPa
 
 **Material Comparison**
-Al 6061-T6: E = 68.9 GPa, Fy = 241 MPa, p = 2700 kg/m^3, Fy/p = 89.3, p/(E^1/2) = 10.29 * 10^3, Truss mass = 28.7 kg, Deflection = 18.9 mm
-Steel A500-C: E = 200 GPa, Fy = 317 MPa, p = 7850 kg/m^3, Fy/p = 40.4, p/(E^1/2) = 17.55 * 10^3, Truss mass = 65.4 kg, Deflection = 7.5 mm
+Al 6061-T6: E = 68.9 GPa, Fy = 241 MPa, p = 2700 kg/m^3, Fy/p = 89.3, p/(E^1/2) = 10.29 * 10^-3, Truss mass = 28.7 kg, Deflection = 18.9 mm
+Steel A500-C: E = 200 GPa, Fy = 317 MPa, p = 7850 kg/m^3, Fy/p = 40.4, p/(E^1/2) = 17.55 * 10^-3, Truss mass = 65.4 kg, Deflection = 7.5 mm
 
 **Use of round tubes:** A round tube is equally hard to buckle in every direction. It also puts the material far from the centre, which makes it stiff for its weight.
 
 To keep the design simple, I used only two tube sizes. All tension members use the smallest tube, Ø1.000″ × 0.065″, which is already strong enough. All compression members use Ø2.500″ × 0.065″, because they have to resist buckling
 
 ## Vertical Deflection
+I used the unit-load (virtual work) method. First, I put a load of 1 pointing down at the middle bottom joint (joint 4) and found the force n in each member from that load. Then:
 Deflection = Σ n·N·L / (A·E)
 Here N is the real member force, and L, A and E are the member's length, cross-sectional area, and stiffness (Young's modulus). The load is spread evenly, so the bridge sags most in the middle.
 
