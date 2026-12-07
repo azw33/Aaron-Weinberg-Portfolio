@@ -77,6 +77,9 @@ m = Σ ρ*Ai*Li, with ρ = 2700 kg/m^3
 m = 2*(3.99 + 8.66 + 3.87 + 4.46 + 7.75) = 57.5kg
 
 ## Design Iterations
+I compared the Howe and the Warren truss. Both had 6 panels, a height of 2.0 m, and the same tube rule where there is one small tube size for the tension members and one larger size for the compression members. Both versions passed the factor of safety of 2.0 and the 25 mm sag limit, so the deciding factor was weight.
+
+The Howe truss weighed 40.4 kg per truss and the Warren weighed 28.7 kg. The Howe was heavier because its long diagonals are in compression. Long compression members buckle easily, so the Howe needed a bigger 3.000" × 0.083" tube for them, while the Warren only needed 2.500" × 0.065" tubes. Since it was lighter, I chose the Warren for the final design.
 
 ## Final Design and Recommendations
 **Final Design**
