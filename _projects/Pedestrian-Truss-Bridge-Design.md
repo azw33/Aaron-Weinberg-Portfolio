@@ -25,14 +25,14 @@ The load is shared symmetrically between two longitudinal trusses, and the final
 ## Initial Sketches and Truss Geometry
 I started with the two traditional chord-form trusses to narrow down from. The Howe approach puts the long members in compression, which can result in buckling. Warren, on the other hand, drops the verticals and alternates tension and compression diagonals, so it needs fewer members per panel. I decided to go with the Warren approach for this reason.
 
-/assets/images/initial.jpg
+![Initial design sketches]({{ "/assets/images/initial.jpg" | relative_url }}){: style="width: 100%"}
 *Figure 1: Initial design sketches.*
 
-image: /assets/images/cross.png
+![Bridge cross-section]({{ "/assets/images/cross.png" | relative_url }}){: .inline-image-r style="width: 250px"}
 *Figure 2: The Warren with n panels has n + 1 bottom joints and n top joints (j = 2n+1), n bottom-chord members, n−1 top-chord members and 2n diagonals (m = 4n−1). With a pin (2 reactions) and a roller (1 reaction), m+r = 4n+2 = 2j. For n=6 that gives 23+3 = 26 = 2×13, so the truss is statically determinate.*
 
 ## Dimensioned Engineering Drawing
-image: /assets/images/dimensioned.jpg
+![Dimensioned engineering drawing]({{ "/assets/images/dimensioned.jpg" | relative_url }}){: style="width: 100%"}
 *Figure 3: Bottom-chord joints 1-7 sit at 2.00 m spacing. Top-chord joints 8-13 sit at the panel midpoints (x = 1, 3, …, 11 m), 2.00 m above. Every diagonal member is 2.236 m and makes a 63.43-degree angle.*
 
 ## Free-Body Diagrams
@@ -43,19 +43,19 @@ End joint: PL0 = 1.25 × 1.00 = 1.25 kN + 12.8 N = 1.26 kN
 Total weight of the truss members (one truss) = 282 N
 '''
 
-image: /assets/images/forces.jpg
+![Free-body diagram of one truss]({{ "/assets/images/forces.jpg" | relative_url }}){: style="width: 100%"} 
 *Figure 4. Free-body diagram of one whole truss, with the load at every joint (people + truss weight) and the support reactions.*
 '''
 ΣFx = 0: Ax = 0 (no sideways load)
 ΣM1 = 0, and the bridge is symmetric: Ay = Ly = half the total load = 7.641 kN each
 '''
-image: /assets/images/fbd.png
+![Joint free-body diagrams]({{ "/assets/images/fbd.png" | relative_url }}){: style="width: 100%"} 
 *Figure 5. Free-body diagrams of single joints for the method of joints. Unknown member forces are drawn as tension, so a negative answer means the member is actually in compression. Section a–a cuts the truss in two as a second check.*
 
 ## Member Force Analysis
 I solved every joint by hand, starting at the pin 1 and working to the right. Each joint has only two unknown forces, so ΣFx = 0 and ΣFy = 0 are enough. Symmetry was used to solve the rest:
 
-image: /assets/images/members.jpg
+![Member forces]({{ "/assets/images/members.jpg" | relative_url }}){: style="width: 100%"}
 *Figure 6. Force in each member, in kN (people + truss weight)*
 '''
 FS check (need FS >= 2.0)
@@ -106,8 +106,7 @@ The Howe truss weighed 40.4 kg per truss and the Warren weighed 28.7 kg. The How
 
 ## Final Design and Recommendations
 **Final Design**
-image: /assets/images/final.jpg
-Mass/Truss = 28.7kg, min FS = 2.28, deflection at midspan = 18.9mm
+![Final design]({{ "/assets/images/final.jpg" | relative_url }}){: style="width: 100%"} Mass/Truss = 28.7kg, min FS = 2.28, deflection at midspan = 18.9mm
 
 **Engineering Recommendations**
 - Joints: Connect members with bolted plates at all 13 joints, with the member center lines meeting at one point so the joints act like the pins I assumed.
