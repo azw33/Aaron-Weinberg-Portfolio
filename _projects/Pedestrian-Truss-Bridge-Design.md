@@ -6,7 +6,7 @@ featured: true
 image: /assets/images/dimensioned.jpg
 
 ---
-Design Objectives
+## Design Objectives
 
 The goal was to design a planar, pin-jointed truss bridge across a narrow gorge in Ithaca that safely carries pedestrians while using as little material as possible.
 Parameter: Specification
@@ -21,7 +21,7 @@ Supports:	Pin and roller
 
 The load is shared symmetrically between two longitudinal trusses, and the final check includes the self-weight of the members.
 
-##Initial Sketches and Truss Geometry
+## Initial Sketches and Truss Geometry
 I started with the two traditional chord-form trusses to narrow down from. The Howe approach puts the long members in compression, which can result in buckling. Warren, on the other hand, drops the verticals and alternates tension and compression diagonals, so it needs fewer members per panel. I decided to go with the Warren approach for this reason.
 
 image: /assets/images/initial.jpg
@@ -30,11 +30,11 @@ image: /assets/images/initial.jpg
 image: /assets/images/cross.png
 *Figure 2: The Warren with n panels has n + 1 bottom joints and n top joints (j = 2n+1), n bottom-chord members, n−1 top-chord members and 2n diagonals (m = 4n−1). With a pin (2 reactions) and a roller (1 reaction), m+r = 4n+2 = 2j. For n=6 that gives 23+3 = 26 = 2×13, so the truss is statically determinate.*
 
-##Dimensioned Engineering Drawing
+## Dimensioned Engineering Drawing
 image: /assets/images/dimensioned.jpg
 *Figure 3: Bottom-chord joints 1-7 sit at 2.00 m spacing. Top-chord joints 8-13 sit at the panel midpoints (x = 1, 3, …, 11 m), 2.00 m above. Every diagonal member is 2.236 m and makes a 63.43-degree angle.*
 
-##Free-Body Diagrams
+## Free-Body Diagrams
 Each truss carries 1.25 kN per metre. I split that load between the bottom joints based on how much deck each joint holds up: 2.000 m for the middle joints and 1.000 m for the two end joints. Each member's own weight (density × area × length × g) is split in half between its two end joints.
 Middle bottom joint: P = 1.25 kN/m × 2.00 m = 2.50 kN from people + truss weigh → PL1 = 2.50 kN + 17.7 N = 2.52 kN
 End joint: PL0 = 1.25 × 1.00 = 1.25 kN + 11.8 N = 1.26 kN 
@@ -49,14 +49,14 @@ image: /assets/images/forces.png
 /assets/images/fbd.png
 *Figure 5. Free-body diagrams of single joints for the method of joints. Unknown member forces are drawn as tension, so a negative answer means the member is actually in compression. Section a–a cuts the truss in two as a second check.*
 
-##Member Force Analysis
+## Member Force Analysis
 
-##Material and Cross-Section Selection
+## Material and Cross-Section Selection
 
-##Vertical Deflection
+## Vertical Deflection
 
-##Total Structural Mass
+## Total Structural Mass
 
-##Design Iterations
+## Design Iterations
 
-##Final Design and Recommendations
+## Final Design and Recommendations
