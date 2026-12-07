@@ -24,7 +24,7 @@ The load is shared symmetrically between two longitudinal trusses, and the final
 ## Initial Sketches and Truss Geometry
 I started with the two traditional chord-form trusses to narrow down from. The Howe approach puts the long members in compression, which can result in buckling. Warren, on the other hand, drops the verticals and alternates tension and compression diagonals, so it needs fewer members per panel. I decided to go with the Warren approach for this reason.
 
-![Initial design sketches]({{ '/assets/images/initial.jpg' | relative_url }})
+/assets/images/initial.jpg
 *Figure 1: Initial design sketches.*
 
 image: /assets/images/cross.png
