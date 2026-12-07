@@ -5,7 +5,7 @@ description: Lightweight 12 m truss bridge for an Ithaca gorge, designed for min
 technologies:
   - Autodesk Fusion
 featured: true
-image: /assets/images/radio-machine-cad.jpg
+image: /assets/images/dimensioned.jpg
 imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
 ---
 Design Objectives
