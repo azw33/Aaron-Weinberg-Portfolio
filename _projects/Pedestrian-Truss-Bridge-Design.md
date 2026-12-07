@@ -55,6 +55,22 @@ I solved every joint by hand, starting at the pin 1 and working to the right. Ea
 image: /assets/images/members.jpg
 *Figure 6. Force in each member, in kN (people + truss weight)*
 
+FS check (need FS >= 2.0)
+Material: 6061-T6 aluminum, E = 68.9 GPa, Fy = 241 MPa
+1) Tension members - 1.000in x 0.065in, A = 123.2 mm^2
+   Capacity = Fy x A = 241 MPa x 123.2 mm^2 = 29.69 kN
+   Worst: F3,4, F = 10.83 kN
+   FS = 29.69 / 10.83 = 2.74
+2) Compression members -  2.500in x 0.065in, I = 153,502 mm^4, r = 21.9 mm
+   Buckling load: Pcr = pi^2xExI/ L^2
+   Top chord, L = 2.000 m:  Pcr = 26.10 kN
+   Diagonals, L = 2.236 m:  Pcr = 20.88 kN
+   Top chord: F11,10, F = 11.46 kN -> FS = 26.10 / 11.46 = 2.28
+   Diagonal:  F1,13, F = 7.13 kN -> FS = 20.88 / 7.13 = 2.93
+
+   All are above the minimum FS
+
+
 ## Material and Cross-Section Selection
 I chose 6061-T6 aluminum for a few reasons. Tension members need to be strong for their weight (yield strength ÷ density). Compression members fail by buckling, which depends on stiffness (E), so they need to be stiff for their weight. Aluminum beats steel on both. 
 
