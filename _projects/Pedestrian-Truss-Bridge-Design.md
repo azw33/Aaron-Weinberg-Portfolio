@@ -27,7 +27,7 @@ I started with the two traditional chord-form trusses to narrow down from. The H
 image: /assets/images/initial.jpg
 *Figure 1: Initial design sketches.*
 
-image: /assets/images/cross.jpg
+image: /assets/images/cross.png
 *Figure 2: The Warren with n panels has n + 1 bottom joints and n top joints (j = 2n+1), n bottom-chord members, n−1 top-chord members and 2n diagonals (m = 4n−1). With a pin (2 reactions) and a roller (1 reaction), m+r = 4n+2 = 2j. For n=6 that gives 23+3 = 26 = 2×13, so the truss is statically determinate.*
 
 ##Dimensioned Engineering Drawing
@@ -43,7 +43,11 @@ Total weight of the truss members (one truss) = 255 N
 image: /assets/images/forces.png
 *Figure 4. Free-body diagram of one whole truss, with the load at every joint (people + truss weight) and the support reactions.*
 
+ΣFx = 0: Ax = 0 (no sideways load)
+ΣM1 = 0, and the bridge is symmetric: Ay = Ly = half the total load = 7.627 kN each
 
+/assets/images/fbd.png
+*Figure 5. Free-body diagrams of single joints for the method of joints. Unknown member forces are drawn as tension, so a negative answer means the member is actually in compression. Section a–a cuts the truss in two as a second check.*
 
 ##Member Force Analysis
 
