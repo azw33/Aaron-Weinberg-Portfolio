@@ -3,7 +3,7 @@ layout: project
 title: Pedestrian Truss Bridge Design
 description: Lightweight 12 m truss bridge for an Ithaca gorge, designed for minimum weight at a factor of safety of 2
 featured: true
-image: /assets/images/dimensioned.jpg
+image: /assets/images/IMG_0357.jpg
 
 ---
 ## Design Objectives
