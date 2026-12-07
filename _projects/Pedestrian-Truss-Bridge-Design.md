@@ -10,14 +10,15 @@ image: /assets/images/dimensioned.jpg
 
 The goal was to design a planar, pin-jointed truss bridge across a narrow gorge in Ithaca that safely carries pedestrians while using as little material as possible.
 Parameter: Specification
+'''
 Span: 12 m
 Truss height: 2.0–3.0 m
-Bridge width:	2.0 m
-Maximum vertical load:	30 kN (uniformly distributed)
-Minimum factor of safety:	2.0
-Maximum vertical deflection:	25 mm
-Supports:	Pin and roller
-
+Bridge width: 2.0 m
+Maximum vertical load: 30 kN (uniformly distributed)
+Minimum factor of safety: 2.0
+Maximum vertical deflection: 25 mm
+Supports: Pin and roller
+'''
 
 The load is shared symmetrically between two longitudinal trusses, and the final check includes the self-weight of the members.
 
@@ -35,17 +36,19 @@ image: /assets/images/dimensioned.jpg
 *Figure 3: Bottom-chord joints 1-7 sit at 2.00 m spacing. Top-chord joints 8-13 sit at the panel midpoints (x = 1, 3, …, 11 m), 2.00 m above. Every diagonal member is 2.236 m and makes a 63.43-degree angle.*
 
 ## Free-Body Diagrams
-Each truss carries 1.25 kN per metre. I split that load between the bottom joints based on how much deck each joint holds up: 2.000 m for the middle joints and 1.000 m for the two end joints. Each member's own weight (density × area × length × g) is split in half between its two end joints.
-Middle bottom joint: P = 1.25 kN/m × 2.00 m = 2.50 kN from people + truss weigh → PL1 = 2.50 kN + 19.7 N = 2.52 kN
+Each truss carries 1.25 kN per meter. I split that load between the bottom joints based on how much deck each joint holds up: 2.000 m for the middle joints and 1.000 m for the two end joints. Each member's own weight (density × area × length × g) is split in half between its two end joints.
+'''
+Middle bottom joint: P = 1.25 kN/m × 2.00 m = 2.50 kN from people + truss weight → PL1 = 2.50 kN + 19.7 N = 2.52 kN
 End joint: PL0 = 1.25 × 1.00 = 1.25 kN + 12.8 N = 1.26 kN 
 Total weight of the truss members (one truss) = 282 N
+'''
 
 image: /assets/images/forces.jpg
 *Figure 4. Free-body diagram of one whole truss, with the load at every joint (people + truss weight) and the support reactions.*
-
+'''
 ΣFx = 0: Ax = 0 (no sideways load)
 ΣM1 = 0, and the bridge is symmetric: Ay = Ly = half the total load = 7.641 kN each
-
+'''
 image: /assets/images/fbd.png
 *Figure 5. Free-body diagrams of single joints for the method of joints. Unknown member forces are drawn as tension, so a negative answer means the member is actually in compression. Section a–a cuts the truss in two as a second check.*
 
@@ -54,7 +57,7 @@ I solved every joint by hand, starting at the pin 1 and working to the right. Ea
 
 image: /assets/images/members.jpg
 *Figure 6. Force in each member, in kN (people + truss weight)*
-
+'''
 FS check (need FS >= 2.0)
 Material: 6061-T6 aluminum, E = 68.9 GPa, Fy = 241 MPa
 1) Tension members - 1.000in x 0.065in, A = 123.2 mm^2
@@ -67,20 +70,20 @@ Material: 6061-T6 aluminum, E = 68.9 GPa, Fy = 241 MPa
    Diagonals, L = 2.236 m:  Pcr = 20.88 kN
    Top chord: F11,10, F = 11.46 kN -> FS = 26.10 / 11.46 = 2.28
    Diagonal:  F1,13, F = 7.13 kN -> FS = 20.88 / 7.13 = 2.93
-
+'''
    All are above the minimum FS
 
 
 ## Material and Cross-Section Selection
 I chose 6061-T6 aluminum for a few reasons. Tension members need to be strong for their weight (yield strength ÷ density). Compression members fail by buckling, which depends on stiffness (E), so they need to be stiff for their weight. Aluminum beats steel on both.
-
+'''
 σ = F/A = 10.83 kN / 123.2 mm^2 = 87.9 MPa for the tension member and σ = 11.46 kN / 320.8 mm^2 = 35.7 MPa
-
+'''
 **Material Comparison**
 Al 6061-T6: E = 68.9 GPa, Fy = 241 MPa, p = 2700 kg/m^3, Fy/p = 89.3, p/(E^1/2) = 10.29 * 10^-3, Truss mass = 28.7 kg, Deflection = 18.9 mm
 Steel A500-C: E = 200 GPa, Fy = 317 MPa, p = 7850 kg/m^3, Fy/p = 40.4, p/(E^1/2) = 17.55 * 10^-3, Truss mass = 65.4 kg, Deflection = 7.5 mm
 
-**Use of round tubes:** A round tube is equally hard to buckle in every direction. It also puts the material far from the centre, which makes it stiff for its weight.
+**Use of round tubes:** A round tube is equally hard to buckle in every direction. It also puts the material far from the center, which makes it stiff for its weight.
 
 To keep the design simple, I used only two tube sizes. All tension members use the smallest tube, Ø1.000″ × 0.065″, which is already strong enough. All compression members use Ø2.500″ × 0.065″, because they have to resist buckling
 
@@ -92,9 +95,10 @@ Here N is the real member force, and L, A and E are the member's length, cross-s
 Total deflection = 18.88mm <= 25mm so works within given constraints. 
 
 ## Total Structural Mass
+'''
 m = Σ ρ*Ai*Li, with ρ = 2700 kg/m^3
 m = 2*(3.99 + 8.66 + 3.87 + 4.46 + 7.75) = 57.5kg
-
+'''
 ## Design Iterations
 I compared the Howe and the Warren truss. Both had 6 panels, a height of 2.0 m, and the same tube rule where there is one small tube size for the tension members and one larger size for the compression members. Both versions passed the factor of safety of 2.0 and the 25 mm sag limit, so the deciding factor was weight.
 
@@ -106,6 +110,6 @@ image: /assets/images/final.jpg
 Mass/Truss = 28.7kg, min FS = 2.28, deflection at midspan = 18.9mm
 
 **Engineering Recommendations**
-- Joints: Connect members with bolted plates at all 13 joints, with the member centre lines meeting at one point so the joints act like the pins I assumed.
+- Joints: Connect members with bolted plates at all 13 joints, with the member center lines meeting at one point so the joints act like the pins I assumed.
 - Deck weight: I used the assignment's 30 kN as the total load. A real deck, cross beams and wind bracing add weight and need to be designed separately.
 - Corrosion: 6061-T6 holds up well outdoors. Keep it from touching steel parts directly (use stainless bolts and insulating washers), because the two metals together corrode.
